@@ -1,0 +1,43 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Distribución / empaquetado
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Variables de entorno
+.env
+.env.*
+
+# Flet – archivos generados en tiempo de ejecución
+.flet/
+assets/
+
+# Archivos temporales de prueba
+ctk_err.txt
+ctk_out.txt
+flet_err.txt
+flet_out.txt
+
+# Claude Code
+.claude/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
